@@ -1,0 +1,41 @@
+{
+  "mode": "spark",
+  "harness": "c0a82c0daec68be692b8feb52cf0c1d5a4240a30",
+  "source_sha256": "9a013aef64c582faeec672d21c578130b711ee38fb8583b9db9147b031683e66",
+  "records": 24,
+  "accepted": 7,
+  "review": 17,
+  "pairs": 3,
+  "comparisons": [
+    [
+      437853,
+      435809
+    ],
+    [
+      1,
+      248466
+    ],
+    [
+      50353,
+      39666
+    ]
+  ],
+  "checks": [
+    {
+      "name": "hunt.md",
+      "sha256": "fd8cfd961de79227ef9e5776eb97ecf68e2ecf85a3149daf07d02df93bb7cb77",
+      "bytes": 1350,
+      "harness_delivery": "passed"
+    },
+    {
+      "name": "teacher.md",
+      "sha256": "d90f4985447be16085eea82a5af1058e7f879d21608ef332cd212a39f1574bf6",
+      "bytes": 4443,
+      "harness_delivery": "passed"
+    }
+  ],
+  "utc": "2026-12-28T07:06:31.305Z",
+  "agreement": 18,
+  "no_valid_label": 0,
+  "elapsed_ms": 58256.462
+}

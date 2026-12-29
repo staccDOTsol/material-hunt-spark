@@ -1,0 +1,55 @@
+{
+  "device": "Apple M3 Pro",
+  "os": "macOS 26.6.2 (25G83)",
+  "architecture": "arm64",
+  "cpu_cores": 12,
+  "unified_ram_bytes": 38654705664,
+  "node": "v26.15.1",
+  "python": "3.14.8",
+  "llama_server": "version: 1.1.0 (build 12774, commit 171527522)\nbuilt with AppleClang 21.0.0.21000401 for Darwin arm64",
+  "command": "SPARK_Q4_FILE=\"$PWD/weights/Spark-X2.6-1.7B-Q4_K_M.gguf\" nice -n 3 node guide.mjs spark",
+  "audit": "python3 audit.py inference",
+  "sha256": {
+    "guide.mjs": "7d8c750b5d7eadb29d0e53f351983a5f3438b68bee53e6bf637e380260e3f193",
+    "spark.mjs": "3002307f71243381fab8b8fe8ca71b5f6cf5759eadc0b9fea2d04cd04b056ee3",
+    "cache.mjs": "5df0e487a3a2ca6cbf4d9d3d28f0538c37c2299124a052dfabbb5ed1e7aa437b",
+    "audit.py": "fbaace6b2f4d689835298f4815049df8a0261bac5eab728171fe9dfef17375a2",
+    "prereg.sha256": "e1f18e441bec0590e35b6bb3e3d87e3c73a71693f6073634c34a8821ca40f3bc",
+    "HARNESS.sha256": "1513be4726ecf9a5a4a001945f65aa7f5b92094ffc32cdc65ea07b09bad02c50",
+    "model-receipt.json": "899f71d0882f0b5ef6740abd047060b5aaff08f9c244c53737fdf791d102c76f",
+    "weights-metadata.json": "4720ddffbae3e0bf02c57a6041f7d099bcca94597d87cb85f9010d5da813d133",
+    "inference/audit.json": "b59ccf7a1d2972e23cf89db7e6d0bdd14dd4f1629e73bffbc28e9a05725523c7",
+    "inference/checks.json": "3a969de6fcadc909bfb775537e4a888fe27f563aea819bd99c4c14da2e70e0cf",
+    "inference/hunt.md": "fd8cfd961de79227ef9e5776eb97ecf68e2ecf85a3149daf07d02df93bb7cb77",
+    "inference/inference.json": "4bb17041fcf8f5a5f355b9716d7e4b94a3bd5b41d04e69a4b0556fb1ea2cf04b",
+    "inference/teacher.md": "d90f4985447be16085eea82a5af1058e7f879d21608ef332cd212a39f1574bf6"
+  },
+  "weight_source": {
+    "started": "2026-12-28T06:56:57.719Z",
+    "model": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+    "url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/resolve/547ea7e236a6021ff027eab8e393f1bc38b6de81/Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "size": 1768720512,
+    "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "cache_reuse": false,
+    "resumed_from_bytes": 588642089,
+    "first_started": "2026-12-28T06:52:45.163Z",
+    "done": "2026-12-28T07:05:20.895Z",
+    "verified": "SparkACEHarness verifyModelFile passed"
+  },
+  "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+  "pressure_before": 1,
+  "utc_start": "2026-12-28T07:05:32.929+00:00",
+  "utc_end": "2026-12-28T07:06:31.323+00:00",
+  "process_exit": 0,
+  "pressure_after": 1,
+  "priority": {
+    "nodeNice": 3,
+    "serverNice": 3
+  },
+  "model_responses_checked": 24,
+  "requested_accelerator": "CPU only",
+  "runtime_log_selected": [
+    "0.02.580.415 I srv  server_run_i: model loaded"
+  ]
+}

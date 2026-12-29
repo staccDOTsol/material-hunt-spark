@@ -1,0 +1,454 @@
+{
+  "model": "XHToken/Spark-X2.6-1.7B-GGUF",
+  "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+  "gguf": {
+    "name": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "path": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "size": 1768720512,
+    "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+  },
+  "server": "version: 1.1.0 (build 12774, commit 171527522)\nbuilt with AppleClang 21.0.0.21000401 for Darwin arm64",
+  "args": [
+    "--alias",
+    "XHToken/Spark-X2.6-1.7B-GGUF",
+    "--offline",
+    "--no-webui",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "56355",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "1",
+    "--threads-batch",
+    "1",
+    "--device",
+    "none",
+    "--n-gpu-layers",
+    "0",
+    "--no-op-offload",
+    "--no-kv-offload",
+    "--threads-http",
+    "1",
+    "--poll",
+    "0",
+    "--poll-batch",
+    "0",
+    "--cache-ram",
+    "0",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--no-warmup"
+  ],
+  "priority": {
+    "nodeNice": 3,
+    "serverNice": 3
+  },
+  "threadLimits": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "question": "Choose a workshop from OIL, METAL, CERAMIC, STONE, WOOD, TEXTILE, REVIEW. Use OIL for oil paintings on a simple support, CERAMIC for fired pottery including glazed wares, and METAL, WOOD, STONE or TEXTILE for a single clear material. Use REVIEW for ambiguous, changed, mixed or other media. Use the medium over the title. Return one uppercase label, without explanation.",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "stream": false,
+    "reasoning_effort": "none",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "elapsed_ms": 54567,
+  "outputs": [
+    {
+      "id": 1,
+      "label": "METAL",
+      "answer": "METAL",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 131,
+        "total_tokens": 134,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "ms": 7375,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 436535,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 136,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1518,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 437853,
+      "label": "OIL",
+      "answer": "OIL",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 142,
+        "total_tokens": 145,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1985,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 435882,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 141,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1810,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 435809,
+      "label": "OIL",
+      "answer": "OIL",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 133,
+        "total_tokens": 136,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1355,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 459055,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 136,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1517,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 449536,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 143,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1843,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 544320,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 138,
+        "total_tokens": 143,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1888,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 205485,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 149,
+        "total_tokens": 152,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1997,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 316945,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 135,
+        "total_tokens": 138,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1714,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 248466,
+      "label": "METAL",
+      "answer": "METAL",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 139,
+        "total_tokens": 142,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1667,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 247008,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 151,
+        "total_tokens": 154,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 2214,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 50353,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 148,
+        "total_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 2537,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 39666,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 148,
+        "total_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 2503,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 452160,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 176,
+        "total_tokens": 179,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 4167,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 464119,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 142,
+        "total_tokens": 145,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1870,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 469960,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 143,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 2093,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 501788,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 139,
+        "total_tokens": 142,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1695,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 751213,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 133,
+        "total_tokens": 136,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1422,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 466123,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 131,
+        "total_tokens": 136,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1582,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 10351,
+      "label": "OIL",
+      "answer": "OIL",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 136,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1516,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 446081,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 140,
+        "total_tokens": 143,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1844,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 451334,
+      "label": "REVIEW",
+      "answer": "REVIEW",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 140,
+        "total_tokens": 143,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1654,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    },
+    {
+      "id": 547802,
+      "label": "CERAMIC",
+      "answer": "CERAMIC",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 136,
+        "total_tokens": 141,
+        "prompt_tokens_details": {
+          "cached_tokens": 111
+        }
+      },
+      "ms": 1694,
+      "response_model": "XHToken/Spark-X2.6-1.7B-GGUF"
+    }
+  ]
+}
