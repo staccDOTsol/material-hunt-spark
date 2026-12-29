@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Material Hunt (HER Hack-Astron #10: Spark x SparkACEHarness)
 
 **Open track.** A local museum-education workflow that turns 24 frozen Metropolitan Museum of Art Open Access (CC0) records into a verified learner worksheet (`outputs/hunt.md`) and teacher answer key (`outputs/teacher.md`), powered by `XHToken/Spark-X2.6-1.7B-GGUF` (Q4_K_M) running locally through `SparkACEHarness`.
